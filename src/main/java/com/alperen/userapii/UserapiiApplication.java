@@ -1,0 +1,13 @@
+package com.alperen.userapii;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class UserapiiApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(UserapiiApplication.class, args);
+	}
+
+}
